@@ -7,6 +7,7 @@ Se comprueba que los dos archivos de configuración del Nginx, de los dos servid
 
 ## Captura 3 y 4
 Se comprueba la conectividad de los contenedores
+<br>
 ![Imagen3](images/3.png)
 ![Imagen4](images/4.png)
 
